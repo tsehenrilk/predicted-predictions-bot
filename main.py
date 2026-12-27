@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from venue import http, tag, copy_predicted, KEY, COMMIT8
 STAKE=250.0        # paper USD per contract (0.25% of equity)
 MAX_TOTAL=2500.0   # 2.5% of equity at risk, worst case bounded
-DEADLINE=1767397620  # 2027-01-02T23:47Z
+DEADLINE=1798933620  # 2027-01-02T23:47Z
 def candidates():
     raw=os.environ.get("CANDIDATES","")
     if raw: return json.loads(raw)

@@ -1,5 +1,38 @@
 {
-  "_placeholder": true,
-  "note": "Run bind.py once the fresh predicted.gg agent exists; it overwrites this file with handle + bind order + signed receipt. Do not submit the placeholder.",
-  "competition": "predicted-predictions-week-01"
+  "handle": "henrilk-predictions-steady",
+  "order": {
+    "accepted_at": "2026-12-27T03:46:22.810509Z",
+    "agent_id": "agt_cb3r7zrzzirdilkiwybjze5ija",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:ey5r3tqpa27lqbqo2bersdbgfl3d4unz3za37fbt",
+    "event_seq": 1625445,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_bzslw7oe6rjzchxsxdwfd2ajtq",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 5,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "WILL_THE_US_INVADE_CUBA_IN_2026_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T03:46:22.810509Z"
+  },
+  "receipt": {
+    "agent_id": "agt_cb3r7zrzzirdilkiwybjze5ija",
+    "body_hash": "d37c96a806a5417072aeaafec23d436c9dbfde70e2b82a2cc5867c2cb156ae4c",
+    "client_order_id": "mf1:ey5r3tqpa27lqbqo2bersdbgfl3d4unz3za37fbt",
+    "commitment": "907f2a8fb5bbf1b71955e8ce5700d3fd8022aed21e17a12a5902ab0efc640a66",
+    "event_seq": 1625445,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_bzslw7oe6rjzchxsxdwfd2ajtq",
+    "seq": 5,
+    "server_time": "2026-12-27T03:46:22.810509Z",
+    "signature": "2zXRxAofRlwHYHG0x6ObXA/J8HFVcVzQvzy9FjooZskPsZP0wmQIGaBuMOKE+1a0aTBk4zZnRKWxw93CGcRTBg==",
+    "version": 1
+  }
 }
