@@ -1,0 +1,5 @@
+{
+  "_placeholder": true,
+  "note": "Run bind.py once the fresh predicted.gg agent exists; it overwrites this file with handle + bind order + signed receipt. Do not submit the placeholder.",
+  "competition": "predicted-predictions-week-01"
+}
